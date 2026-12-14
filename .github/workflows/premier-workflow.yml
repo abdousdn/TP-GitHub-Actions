@@ -17,6 +17,12 @@ jobs:
       - name: Nom du projet
         run: echo "Projet TP DevOps"
 
+      # Exercice 3 : mon nom et la date d'exécution
+      - name: Afficher mon nom et la date d'exécution
+        run: |
+          echo "Nom : Abdou"
+          echo "Date d'exécution : $(date '+%d/%m/%Y %H:%M:%S')"
+
       - name: Afficher la date
         run: date
 
