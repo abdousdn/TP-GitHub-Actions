@@ -9,8 +9,13 @@ jobs:
   premier-job:
     runs-on: ubuntu-latest
     steps:
+      # Exercice 1 : message modifié
       - name: Afficher un message
-        run: echo "Bonjour ! Mon premier GitHub Actions fonctionne."
+        run: echo "Bienvenue dans le cours DevOps"
+
+      # Exercice 2 : nom du projet
+      - name: Nom du projet
+        run: echo "Projet TP DevOps"
 
       - name: Afficher la date
         run: date
