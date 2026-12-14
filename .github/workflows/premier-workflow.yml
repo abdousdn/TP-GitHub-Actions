@@ -23,6 +23,10 @@ jobs:
           echo "Nom : Abdou"
           echo "Date d'exécution : $(date '+%d/%m/%Y %H:%M:%S')"
 
+      # Exercice 4 : nouvelle modification pour tester le déclenchement automatique
+      - name: Test du déclenchement automatique
+        run: echo "Workflow déclenché automatiquement après le commit !"
+
       - name: Afficher la date
         run: date
 
